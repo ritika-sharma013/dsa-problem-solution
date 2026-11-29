@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0678-valid-parenthesis-string) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0898-bitwise-ors-of-subarrays) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 ## Stack
 |  |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0539-minimum-time-difference](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0539-minimum-time-difference) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0898-bitwise-ors-of-subarrays) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0287-find-the-duplicate-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0898-bitwise-ors-of-subarrays) |
 | [2401-longest-nice-subarray](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/2401-longest-nice-subarray) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Longest Increasing Subsequence
