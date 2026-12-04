@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0151-reverse-words-in-a-string) |
 | [0287-find-the-duplicate-number](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0287-find-the-duplicate-number) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0557-reverse-words-in-a-string-iii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Design
 |  |
 | ------- |
