@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0287-find-the-duplicate-number) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0633-sum-of-square-numbers](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0633-sum-of-square-numbers) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Design
 |  |
@@ -264,4 +265,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0237-delete-node-in-a-linked-list](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0237-delete-node-in-a-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 <!---LeetCode Topics End-->
