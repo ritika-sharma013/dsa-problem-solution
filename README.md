@@ -207,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0128-longest-consecutive-sequence](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0128-longest-consecutive-sequence) |
+| [0142-linked-list-cycle-ii](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0142-linked-list-cycle-ii) |
 | [0242-valid-anagram](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0389-find-the-difference) |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0151-reverse-words-in-a-string) |
 | [0287-find-the-duplicate-number](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0287-find-the-duplicate-number) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -260,10 +262,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0142-linked-list-cycle-ii) |
 | [0287-find-the-duplicate-number](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0287-find-the-duplicate-number) |
 ## Linked List
 |  |
 | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0142-linked-list-cycle-ii) |
 | [0237-delete-node-in-a-linked-list](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0328-odd-even-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
