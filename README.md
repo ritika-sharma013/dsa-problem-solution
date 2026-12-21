@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0066-plus-one) |
 | [0367-valid-perfect-square](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0367-valid-perfect-square) |
+| [0382-linked-list-random-node](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0382-linked-list-random-node) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -278,9 +279,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0142-linked-list-cycle-ii) |
 | [0237-delete-node-in-a-linked-list](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0328-odd-even-linked-list) |
+| [0382-linked-list-random-node](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0382-linked-list-random-node) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/2104-sum-of-subarray-ranges) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0382-linked-list-random-node](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0382-linked-list-random-node) |
+## Randomized
+|  |
+| ------- |
+| [0382-linked-list-random-node](https://github.com/ritika-sharma013/dsa-problem-solution/tree/master/0382-linked-list-random-node) |
 <!---LeetCode Topics End-->
